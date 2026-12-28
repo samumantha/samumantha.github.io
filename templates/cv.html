@@ -1,9 +1,43 @@
 {% extends "base.html" %}
 
+{% block extra_head %}<link rel="stylesheet" href="{{ get_url(path="css/cv.css", cachebust=true) }}">{% endblock extra_head %}
+
 {% block content %}
-<h1 class="title">
-  {{ page.title }}
-</h1>
-<p class="subtitle"><strong>{{ page.date }}</strong></p>
+{% set cv = load_data(path="content/cv/cv.toml") %}
+<h1>{{ page.title }}</h1>
 {{ page.content | safe }}
+<nav class="cv-toc" aria-label="CV sections">
+  {% for s in cv.sections %}<a href="#{{ s.name | slugify }}">{{ s.name }}</a>{% endfor %}
+</nav>
+{% for s in cv.sections %}
+<section id="{{ s.name | slugify }}">
+  <h2>{{ s.name }}</h2>
+  {% for e in s.entries %}
+  <article class="cv-entry">
+    <h3>{{ e.title }}</h3>
+    {% if e.when or e.place %}
+    <p class="cv-meta">
+      {% if e.when %}<span class="accent-data">{{ e.when }}</span>{% endif %}
+      {% if e.place %}{% if e.place_url %}<a href="{{ e.place_url }}">{{ e.place }}</a>{% else %}<span>{{ e.place }}</span>{% endif %}{% endif %}
+    </p>
+    {% endif %}
+    {% if e.text %}{{ e.text | markdown | safe }}{% endif %}
+    {% if e.links %}
+    <p class="cv-links">{% for l in e.links %}<a href="{{ l.url }}">{{ l.name }}</a>{% endfor %}</p>
+    {% endif %}
+    {% if e.images %}
+    <div class="cv-images">
+      {% for i in e.images %}
+      {% set small = resize_image(path="content/cv/" ~ i.file, width=1000, height=1000, op="fit") %}
+      <figure>
+        <a href="{{ page.permalink ~ i.file }}"><img src="{{ small.url }}" width="{{ small.width }}" height="{{ small.height }}" alt="{{ i.alt or "" }}" loading="lazy"></a>
+        {% if i.caption %}<figcaption>{{ i.caption }}</figcaption>{% endif %}
+      </figure>
+      {% endfor %}
+    </div>
+    {% endif %}
+  </article>
+  {% endfor %}
+</section>
+{% endfor %}
 {% endblock content %}
