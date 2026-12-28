@@ -1,6 +1,7 @@
 +++
+draft = true
 title="Samus saurblog"
-template="bloglanding.html"
+sort_by="date"
 +++
 
 Some blogs
