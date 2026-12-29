@@ -50,6 +50,44 @@ Master's thesis, followed by research for the dissertation, mostly part time.
 """
 
 [[sections]]
+name = "Leadership and community roles"
+
+[[sections.entries]]
+when = "2026 – now"
+title = "Chairperson"
+place = "Nordic-RSE Association"
+place_url = "https://nordic-rse.org"
+text = "Board member since 2021."
+
+[[sections.entries]]
+when = "2026"
+title = "Funding Application Reviewer"
+place = "CHARTED (UK)"
+text = "Evaluating proposals supporting digital Research Technical Professionals."
+
+[[sections.entries]]
+when = "2025 – now"
+title = "Member"
+place = "ELIXIR FAIR Training Working Group"
+
+[[sections.entries]]
+when = "2025 – now"
+title = "Member"
+place = "ELIXIR Training platform"
+
+[[sections.entries]]
+when = "2025"
+title = "Fellow"
+place = "Institute for Research Software"
+place_url = "https://www.software.ac.uk/fellowship-programme/samantha-wittke"
+text = "Focusing on Nordic research software communities."
+
+[[sections.entries]]
+when = "10/2012 – 10/2014"
+title = "Managing committee member"
+place = "Glashaus e.V., Bayreuth, Germany"
+
+[[sections]]
 name = "Education"
 
 [[sections.entries]]
@@ -148,3 +186,121 @@ place = "Bergen test, 2009"
 when = "B1"
 title = "Finnish"
 place = "Self-assessed"
+
+[[sections]]
+name = "Events and community sessions"
+
+[[sections.entries]]
+when = "02/2027"
+title = "Nordic Basic Scientific Computing 2027"
+place = "Co-lead organizer, Otaniemi, Finland"
+text = "An upcoming three-day gathering, 10 – 12 February 2027, for people who support research with computing, data and software. The focus is on practical discussion and sharing what the daily work is really like."
+links = [
+  { name = "Event page", url = "https://aaltoscicomp.github.io/NoBSC27/" },
+]
+
+[[sections.entries]]
+when = "06/2026"
+title = "Research Facilitation for DRI communities"
+place = "Contributor, workshop at Durham HPC Days, Durham, UK"
+text = "How research facilitators connect researchers with digital research infrastructure (DRI) and the people who run it, and how to make this a recognized role in research teams."
+links = [
+  { name = "Programme", url = "https://hpc-days.github.io/Durham-HPC-Days-2026/programme-days-2026/research-facilitation-for-DRI-friday-session-9" },
+]
+
+[[sections.entries]]
+when = "02/2026"
+title = "Second Finnish RSE meetup"
+place = "Co-lead organizer, Otaniemi, Finland"
+text = "A day of talks and discussions for research software engineers in Finland, with 30 participants from 7 organizations. Held as part of the Nordic Basic Scientific Computing days. I also arranged travel funding for two participants."
+links = [
+  { name = "Summary", url = "https://nordic-rse.org/blog/rse-fi/" },
+]
+
+[[sections.entries]]
+when = "2025, 2026"
+title = "International RSE Day lunches"
+place = "Organizer, Helsinki region, Finland"
+text = "Informal lunch meetups every October for research software engineers in the capital region. The group doubled from 15 people in 2025 to about 30 in 2026."
+links = [
+  { name = "2026", url = "https://nordic-rse.org/blog/international-rse-day/" },
+  { name = "2025", url = "https://nordic-rse.org/blog/int-rse-day/" },
+]
+
+[[sections.entries]]
+when = "06/2025"
+title = "Building Expertise for Sustainable Scientific Software in High-Performance Computing: Bridging Training Gaps in the Research Community"
+place = "Co-organizer, minisymposium at PASC25, Brugg, Switzerland"
+text = "How training initiatives help researchers and developers build sustainable scientific software together, with speakers from several of these initiatives. I also presented CodeRefinery."
+links = [
+  { name = "Abstract, programme and slides", url = "https://doi.org/10.5281/zenodo.15777301" },
+]
+
+[[sections.entries]]
+when = "11/2024"
+title = "Challenges in Professional Skill Development: New Tools and Strategies"
+place = "Co-organizer, Birds of a Feather session at SC24, Atlanta, US"
+text = "Designing learning pathways for high-performance computing: how to connect existing FAIR training materials, find the gaps, and use AI tools to personalize a pathway."
+links = [
+  { name = "Programme", url = "https://sc24.conference-program.com/presentation/?id=bof131&sess=sess596" },
+]
+
+[[sections.entries]]
+when = "05/2024"
+title = "Developing a Sustainable Future for HPC and RSE Skills: Training Pathways and Structures"
+place = "Co-organizer, Birds of a Feather session at ISC 2024, Hamburg, Germany"
+text = "What the community needs to build learning pathways that match real jobs and tasks, and how to make training easier to find and reuse."
+links = [
+  { name = "Programme", url = "https://app.swapcard.com/event/isc-high-performance-2024/planning/UGxhbm5pbmdfMTgyNjc4OA==" },
+  { name = "Background", url = "https://www.epcc.ed.ac.uk/whats-happening/articles/epcc-isc24-developing-sustainable-future-hpc-and-rse-skills-training" },
+]
+
+[[sections.entries]]
+when = "2024 – 2027"
+title = "Co-organizer, Nordic-RSE conferences"
+place = "Nordic-RSE Association"
+place_url = "https://nordic-rse.org"
+text = "Espoo, Finland (2024), Gothenburg, Sweden (2025), Tromsø, Norway (2026), and planning for Tartu, Estonia (2027)."
+
+[[sections.entries]]
+when = "11/2023"
+title = "Pathfinding in HPC Education and Training"
+place = "Co-organizer, Birds of a Feather session at SC23, Denver, US"
+text = "Collecting what learners need in order to build clear learning pathways into high-performance computing. The results went into a paper."
+links = [
+  { name = "Programme", url = "https://sc23.conference-program.com/presentation/?id=bof140&sess=sess410" },
+  { name = "Paper", url = "https://doi.org/10.1145/3626203.3670513" },
+]
+
+[[sections.entries]]
+when = "05/2023"
+title = "First Finnish RSE meetup"
+place = "Co-organizer, Otaniemi, Finland, and online"
+text = "A first step towards a community of research software engineers in Finland: about 15 people met to share experiences and discuss how to work together across organizations."
+links = [
+  { name = "Summary", url = "https://nordic-rse.org/blog/first-finnish-rse-meetup/" },
+]
+
+[[sections.entries]]
+when = "02/2023"
+title = "Teaching and Learning Research Software Engineering"
+place = "Co-organizer, workshop at deRSE23, Paderborn, Germany"
+text = "What a trained research software engineer should know, who needs these skills, and who should teach them. I gave a lightning talk on CodeRefinery, and moderated the discussions on reaching people who need these skills and on the challenges beginners face. The workshop led to a paper on the competencies of research software engineers."
+links = [
+  { name = "Competencies project", url = "https://github.com/the-teachingRSE-project/competencies" },
+  { name = "Paper", url = "https://doi.org/10.12688/f1000research.157778.1" },
+]
+
+[[sections.entries]]
+when = "01/2023"
+title = "Research software development practice"
+place = "Co-organizer, workshop at the NeIC all-hands meeting, Kvitfjell, Norway"
+text = "A show-and-tell on how people in the NeIC community use DevOps and continuous integration, with open problems solved together with the audience."
+links = [
+  { name = "Programme", url = "https://indico.neic.no/event/237/contributions/931/" },
+]
+
+[[sections.entries]]
+when = "10/2011 – 10/2014"
+title = "Co-organizer, Uniopenair music festival"
+place = "Bayreuth, Germany"
