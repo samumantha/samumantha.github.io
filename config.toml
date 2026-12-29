@@ -27,6 +27,4 @@ header_nav = [
   { path = "@/about/index.md", name = "About" },
   { path = "@/talks/index.md", name = "Talks and teaching" },
   { path = "@/publications/index.md", name = "Research outputs" },
-  # Hidden for now. To bring the blog back, uncomment it here and remove `draft = true` from its files.
-  # { path = "@/blog/_index.md", name = "Blog" },
 ]
