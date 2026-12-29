@@ -1,0 +1,306 @@
+# The timeline on the About page.
+# In an entry only `title` is required; `when`, `place`, `place_url`, `text` and `links` are optional.
+# Several roles at one employer go in [[sections.entries.roles]], newest first,
+# each with `title`, `when`, `text` and `links`.
+
+[[sections]]
+name = "Work"
+
+[[sections.entries]]
+when = "09/2021 – now"
+title = "CSC – IT Center for Science, Finland"
+title_url = "https://csc.fi"
+
+[[sections.entries.roles]]
+title = "Research Software Engineer"
+when = "2024 – now"
+text = """
+- **CodeRefinery:** community manager since 2024 and project manager since 2025. Working with 11 Nordic partner organizations and about 30 collaborators on planning, budget, reporting, and keeping the project and its community going in the long run.
+- **FAIR training materials:** making the CodeRefinery lessons more FAIR (findable, accessible, interoperable and reusable), building on work started by a colleague and together with others in CodeRefinery. The lessons now carry [machine-readable metadata](https://coderefinery.org/blog/fair-lesson/), so that search engines and catalogues can find them, and releases get a citable DOI. Also writing the [manual pages](https://coderefinery.github.io/manuals/lesson-fair/) that explain the process, so that others can reuse it.
+- **Scientific Computing Ambassador Programme:** co-leading the programme and developing its activities, so that CSC and Finnish research organizations can learn from each other.
+- **ELIXIR Finland:** Deputy Training Coordinator, helping to develop and coordinate training in Finland and with the other ELIXIR countries.
+- **Training:** helping to develop CSC's customer training, organizing courses together with partners, writing materials and guides, and supporting colleagues who teach.
+- **Outreach:** talking with researchers, educators and research support staff about CSC's services, research software engineering and scientific computing.
+- **Funding and strategy:** looking for funding opportunities, contributing to proposals, and building partnerships that help projects last.
+- **Mentoring and teamwork:** leading and facilitating teams across organizations, and mentoring contributors and new instructors.
+"""
+links = [
+  { name = "CodeRefinery", url = "https://coderefinery.org" },
+  { name = "CodeRefinery at NeIC", url = "https://neic.no/coderefinery/" },
+]
+
+[[sections.entries.roles]]
+title = "Geoinformatics Specialist"
+when = "09/2021 – 2024"
+text = """
+- **User support:** helping researchers get started with supercomputers, especially those working with geospatial data.
+- **Training:** organizing and teaching courses on geocomputing with Python and R, machine learning with spatial data, and using supercomputers for both.
+- **Documentation:** writing guides and tutorials that researchers can follow on their own.
+"""
+
+[[sections.entries]]
+when = "10/2016 – 12/2026"
+title = "Researcher"
+place = "Finnish Geospatial Research Institute (FGI), Finland"
+text = """
+Master's thesis, followed by research for the dissertation, mostly part time.
+
+- **Research:** using time series of satellite images and laser scans to study fields and forests, and publishing the results together with colleagues.
+- **FAIR software and data:** developing the EODIE software and supporting the FAIRification of the LiPheStream dataset. Both are under [Research outputs](/research-outputs/#software-and-data).
+"""
+
+[[sections]]
+name = "Leadership and community roles"
+
+[[sections.entries]]
+when = "2026 – now"
+title = "Chairperson"
+place = "Nordic-RSE Association"
+place_url = "https://nordic-rse.org"
+text = "Board member since 2021."
+
+[[sections.entries]]
+when = "2026"
+title = "Funding Application Reviewer"
+place = "CHARTED (UK)"
+text = "Evaluating proposals supporting digital Research Technical Professionals."
+
+[[sections.entries]]
+when = "2025 – now"
+title = "Member"
+place = "ELIXIR FAIR Training Working Group"
+
+[[sections.entries]]
+when = "2025 – now"
+title = "Member"
+place = "ELIXIR Training platform"
+
+[[sections.entries]]
+when = "2025"
+title = "Fellow"
+place = "Institute for Research Software"
+place_url = "https://www.software.ac.uk/fellowship-programme/samantha-wittke"
+text = "Focusing on Nordic research software communities."
+
+[[sections.entries]]
+when = "10/2012 – 10/2014"
+title = "Managing committee member"
+place = "Glashaus e.V., Bayreuth, Germany"
+
+[[sections]]
+name = "Education"
+
+[[sections.entries]]
+when = "2026"
+title = "Doctor of Science, Geoinformatics / Remote Sensing"
+place = "Aalto University and Finnish Geospatial Research Institute, Finland"
+text = "Dissertation: *Applications of open remote sensing tools and multitemporal data in natural resource monitoring*."
+links = [
+  { name = "Dissertation", url = "https://aaltodoc.aalto.fi/handle/123456789/146709" },
+]
+
+[[sections.entries]]
+when = "2017"
+title = "Master of Science, Geomatics / Geo-information Technology"
+place = "HafenCity University Hamburg, Germany"
+
+[[sections.entries]]
+when = "2014"
+title = "Bachelor of Science, Environmental Sciences / Geoecology"
+place = "University of Bayreuth, Germany"
+
+[[sections]]
+name = "Certifications and training"
+
+[[sections.entries]]
+when = "2026"
+title = "Certified Community Manager"
+place = "Center for Scientific Collaboration and Community Engagement - CSCCE"
+text = "Gave me a vocabulary and frameworks for things I was already doing in my communities, and new tools for online engagement, working with volunteers and empowering community champions. Just as valuable: getting to know other community managers in similar situations."
+links = [
+  { name = "Programme", url = "https://www.cscce.org/trainings/cscce-community-manager-certification-program/" },
+  { name = "Blog", url = "https://www.cscce.org/2026/11/19/congratulations-to-our-newest-cscce-certified-community-managers-q4-2026/" },
+]
+
+[[sections.entries]]
+when = "2026"
+title = "Train-the-Trainer mentorship"
+place = "ELIXIR and GOBLET"
+text = "Prepared me to train other trainers, and to organize and teach Train-the-Trainer courses in Finland, such as the one at CSC in November 2026."
+links = [
+  { name = "Programme", url = "https://elixir-europe-training.github.io/ELIXIR-Training-SPLASH/train-the-trainer-mentorship" },
+]
+
+[[sections.entries]]
+when = "03/2026 – 04/2026"
+title = "OSPARK Bootcamp"
+place = "Digital Research Academy and OLS"
+text = "Open Science Promotion and Advocacy for Research Knowledge: outreach and marketing for open research initiatives and communities."
+links = [
+  { name = "Project", url = "https://oscars-project.eu/projects/ospark-bootcamp-open-science-promotion-and-advocacy-research-knowledge-bootcamp" },
+]
+
+[[sections.entries]]
+when = "10/2025 – 11/2025"
+title = "CyberAmbassadors"
+place = "Michigan State University, funded by the US National Science Foundation"
+text = "Certificate in professional skills: communication, teamwork and leadership."
+links = [
+  { name = "Programme", url = "https://sites.google.com/msu.edu/cyberambassadors/" },
+]
+
+[[sections.entries]]
+when = "10/2022"
+title = "Basics of facilitation"
+place = "Grape People, Finland"
+place_url = "https://grapepeople.fi/"
+text = "Taught me how to make meetings warm and welcoming, and how to help everyone feel seen, heard and involved in discussions and decisions."
+
+[[sections.entries]]
+when = "2020"
+title = "Certified Instructor"
+place = "The Carpentries and CodeRefinery"
+text = "Taught me how people learn, which teaching practices are backed by evidence, and how to make a classroom welcoming for everyone, with plenty of live practice and feedback. It also qualifies me to teach and organize Carpentries workshops."
+links = [
+  { name = "Instructor training", url = "https://carpentries.org/instructor-training/" },
+]
+
+[[sections]]
+name = "Languages"
+
+[[sections.entries]]
+when = "Native"
+title = "German"
+
+[[sections.entries]]
+when = "C1"
+title = "English"
+place = "Self-assessed"
+
+[[sections.entries]]
+when = "C1"
+title = "Norwegian"
+place = "Bergen test, 2009"
+
+[[sections.entries]]
+when = "B1"
+title = "Finnish"
+place = "Self-assessed"
+
+[[sections]]
+name = "Events and community sessions"
+
+[[sections.entries]]
+when = "02/2027"
+title = "Nordic Basic Scientific Computing 2027"
+place = "Co-lead organizer, Otaniemi, Finland"
+text = "An upcoming three-day gathering, 10 – 12 February 2027, for people who support research with computing, data and software. The focus is on practical discussion and sharing what the daily work is really like."
+links = [
+  { name = "Event page", url = "https://aaltoscicomp.github.io/NoBSC27/" },
+]
+
+[[sections.entries]]
+when = "06/2026"
+title = "Research Facilitation for DRI communities"
+place = "Contributor, workshop at Durham HPC Days, Durham, UK"
+text = "How research facilitators connect researchers with digital research infrastructure (DRI) and the people who run it, and how to make this a recognized role in research teams."
+links = [
+  { name = "Programme", url = "https://hpc-days.github.io/Durham-HPC-Days-2026/programme-days-2026/research-facilitation-for-DRI-friday-session-9" },
+]
+
+[[sections.entries]]
+when = "02/2026"
+title = "Second Finnish RSE meetup"
+place = "Co-lead organizer, Otaniemi, Finland"
+text = "A day of talks and discussions for research software engineers in Finland, with 30 participants from 7 organizations. Held as part of the Nordic Basic Scientific Computing days. I also arranged travel funding for two participants."
+links = [
+  { name = "Summary", url = "https://nordic-rse.org/blog/rse-fi/" },
+]
+
+[[sections.entries]]
+when = "2025, 2026"
+title = "International RSE Day lunches"
+place = "Organizer, Helsinki region, Finland"
+text = "Informal lunch meetups every October for research software engineers in the capital region. The group doubled from 15 people in 2025 to about 30 in 2026."
+links = [
+  { name = "2026", url = "https://nordic-rse.org/blog/international-rse-day/" },
+  { name = "2025", url = "https://nordic-rse.org/blog/int-rse-day/" },
+]
+
+[[sections.entries]]
+when = "06/2025"
+title = "Building Expertise for Sustainable Scientific Software in High-Performance Computing: Bridging Training Gaps in the Research Community"
+place = "Co-organizer, minisymposium at PASC25, Brugg, Switzerland"
+text = "How training initiatives help researchers and developers build sustainable scientific software together, with speakers from several of these initiatives. I also presented CodeRefinery."
+links = [
+  { name = "Abstract, programme and slides", url = "https://doi.org/10.5281/zenodo.15777301" },
+]
+
+[[sections.entries]]
+when = "11/2024"
+title = "Challenges in Professional Skill Development: New Tools and Strategies"
+place = "Co-organizer, Birds of a Feather session at SC24, Atlanta, US"
+text = "Designing learning pathways for high-performance computing: how to connect existing FAIR training materials, find the gaps, and use AI tools to personalize a pathway."
+links = [
+  { name = "Programme", url = "https://sc24.conference-program.com/presentation/?id=bof131&sess=sess596" },
+]
+
+[[sections.entries]]
+when = "05/2024"
+title = "Developing a Sustainable Future for HPC and RSE Skills: Training Pathways and Structures"
+place = "Co-organizer, Birds of a Feather session at ISC 2024, Hamburg, Germany"
+text = "What the community needs to build learning pathways that match real jobs and tasks, and how to make training easier to find and reuse."
+links = [
+  { name = "Programme", url = "https://app.swapcard.com/event/isc-high-performance-2024/planning/UGxhbm5pbmdfMTgyNjc4OA==" },
+  { name = "Background", url = "https://www.epcc.ed.ac.uk/whats-happening/articles/epcc-isc24-developing-sustainable-future-hpc-and-rse-skills-training" },
+]
+
+[[sections.entries]]
+when = "2024 – 2027"
+title = "Co-organizer, Nordic-RSE conferences"
+place = "Nordic-RSE Association"
+place_url = "https://nordic-rse.org"
+text = "Espoo, Finland (2024), Gothenburg, Sweden (2025), Tromsø, Norway (2026), and planning for Tartu, Estonia (2027)."
+
+[[sections.entries]]
+when = "11/2023"
+title = "Pathfinding in HPC Education and Training"
+place = "Co-organizer, Birds of a Feather session at SC23, Denver, US"
+text = "Collecting what learners need in order to build clear learning pathways into high-performance computing. The results went into a paper."
+links = [
+  { name = "Programme", url = "https://sc23.conference-program.com/presentation/?id=bof140&sess=sess410" },
+  { name = "Paper", url = "https://doi.org/10.1145/3626203.3670513" },
+]
+
+[[sections.entries]]
+when = "05/2023"
+title = "First Finnish RSE meetup"
+place = "Co-organizer, Otaniemi, Finland, and online"
+text = "A first step towards a community of research software engineers in Finland: about 15 people met to share experiences and discuss how to work together across organizations."
+links = [
+  { name = "Summary", url = "https://nordic-rse.org/blog/first-finnish-rse-meetup/" },
+]
+
+[[sections.entries]]
+when = "02/2023"
+title = "Teaching and Learning Research Software Engineering"
+place = "Co-organizer, workshop at deRSE23, Paderborn, Germany"
+text = "What a trained research software engineer should know, who needs these skills, and who should teach them. I gave a lightning talk on CodeRefinery, and moderated the discussions on reaching people who need these skills and on the challenges beginners face. The workshop led to a paper on the competencies of research software engineers."
+links = [
+  { name = "Competencies project", url = "https://github.com/the-teachingRSE-project/competencies" },
+  { name = "Paper", url = "https://doi.org/10.12688/f1000research.157778.1" },
+]
+
+[[sections.entries]]
+when = "01/2023"
+title = "Research software development practice"
+place = "Co-organizer, workshop at the NeIC all-hands meeting, Kvitfjell, Norway"
+text = "A show-and-tell on how people in the NeIC community use DevOps and continuous integration, with open problems solved together with the audience."
+links = [
+  { name = "Programme", url = "https://indico.neic.no/event/237/contributions/931/" },
+]
+
+[[sections.entries]]
+when = "10/2011 – 10/2014"
+title = "Co-organizer, Uniopenair music festival"
+place = "Bayreuth, Germany"

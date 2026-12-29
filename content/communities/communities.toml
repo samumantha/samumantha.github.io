@@ -1,0 +1,28 @@
+# The "Communities I work with" cards on the homepage come from this file.
+#
+# `name` and `text` are required. `image` is a file in this folder; without it
+# the card shows a placeholder. `photo = true` fills the frame, for photos rather
+# than logos. `credit` is a line below the picture.
+
+[[communities]]
+name = "CodeRefinery"
+url = "https://coderefinery.org"
+image = "coderefinery.png"
+alt = "CodeRefinery logo"
+text = "A Nordic community teaching researchers to write software that is reproducible and reusable. It involves 11 partner organizations and about 30 collaborators."
+
+[[communities]]
+name = "Nordic-RSE"
+url = "https://nordic-rse.org"
+image = "nordic-rse.png"
+alt = "Nordic-RSE logo"
+text = "The Nordic association for research software engineers: people who combine software skills with an understanding of research. I have been on the board since 2021 and co-organize its conferences."
+
+[[communities]]
+name = "Scientific Computing Ambassador Programme"
+url = "https://research.csc.fi/2025/08/21/bringing-csc-closer-to-researchers-scientific-computing-ambassadors-from-and-for-the-research-community/"
+image = "ambassadors.jpg"
+photo = true
+alt = "Participants around a table at the ambassador kick-off meeting, following a presentation on a screen"
+credit = "Photo: CSC"
+text = "A CSC programme that supports collaboration and knowledge exchange between CSC and Finnish research organizations. I co-lead it."

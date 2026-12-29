@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block extra_head %}
+<link rel="stylesheet" href="{{ get_url(path="css/site.css", cachebust=true) }}">
+{% set data = load_data(path="content/talks/talks.toml") %}
+<style>
+{% for t in data.tags %}main:has(#show-{{ t | slugify }}:checked) .talk:not(.tag-{{ t | slugify }}) { display: none; }
+{% endfor %}
+</style>
+{% endblock extra_head %}
+
+{% block content %}
+{% set data = load_data(path="content/talks/talks.toml") %}
+<h1>{{ page.title }}</h1>
+{{ page.content | safe }}
+{% for r in data.roles %}
+<h2>{{ r.name }}</h2>
+{% set entries = r.entries %}
+{% include "entries.html" %}
+{% endfor %}
+<h2>Slides and materials</h2>
+<fieldset class="tags">
+  <legend>Show</legend>
+  <label><input type="radio" name="tag" checked> Everything</label>
+  {% for t in data.tags %}<label><input type="radio" name="tag" id="show-{{ t | slugify }}"> {{ t }}</label>{% endfor %}
+</fieldset>
+<ul class="talks">
+  {% for t in data.talks %}
+  <li class="talk{% for g in t.tags %} tag-{{ g | slugify }}{% endfor %}">
+    <span class="accent-data">{{ t.year }}</span>
+    <div>
+      <a href="{{ t.url }}">{{ t.title }}</a>
+      <span class="talk-tags">{% for g in t.tags %}#{{ g }} {% endfor %}</span>
+    </div>
+  </li>
+  {% endfor %}
+</ul>
+{% endblock content %}

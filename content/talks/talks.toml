@@ -1,0 +1,264 @@
+# Everything on the Talks and teaching page comes from this file.
+# `roles` are the summaries at the top. `talks` is the list below them,
+# and `tags` are the filters for that list, in order.
+
+tags = ["Talks", "Teaching materials", "Research software", "CodeRefinery", "Nordic-RSE", "HPC", "CSC", "Reproducibility"]
+
+[[roles]]
+name = "Teaching and training"
+
+[[roles.entries]]
+when = "03/2027 – 04/2027"
+title = "Organizer and co-instructor, Training material made FAIR by design"
+place = "ELIXIR Finland, at CSC in Espoo"
+text = "An upcoming hands-on workshop, 31 March – 2 April 2027, on applying the FAIR principles to training materials, followed by a hackathon where participants work on their own. Together with ELIXIR Sweden and Belgium."
+links = [
+  { name = "Event page", url = "https://csc.fi/en/training-calendar/training-material-made-fair-by-design/" },
+]
+
+[[roles.entries]]
+when = "11/2026"
+title = "Organizer and co-instructor, Train-the-Trainer"
+place = "ELIXIR Finland, at CSC in Espoo"
+
+[[roles.entries]]
+when = "11/2026"
+title = "Guest lecturer"
+place = "Research Software Camp, Institute for Research Software"
+text = "Code review, in the online session *Byte-sized RSE: Code Review* on 3 November 2026."
+links = [
+  { name = "Research Software Camp 2026", url = "https://www.software.ac.uk/Events/research-software-camp-2026" },
+]
+
+[[roles.entries]]
+when = "2025 + 2026"
+title = "Co-instructor, module 2"
+place = "Data Steward Training Programme, Tampere University"
+text = """
+With Enrico Glerean (Aalto University), I teach the IT and data science skills that data stewards need in their daily work. No prior knowledge is required. The module covers:
+
+- **Lesson 1:** [data science and data-driven research](https://eglerean.github.io/datascience/), and my curated list of [services, training and communities for data stewards](https://siili.rahtiapp.fi/CSC_service_overview_datasteward26?view)
+- **Lesson 2:** hardware and software for data science, with [Building a supercomputer](https://eglerean.github.io/datascience/build_a_supercomputer/) and a [Linux shell crash course](https://scicomp.aalto.fi/scicomp/shell/)
+- **Lesson 3:** [programming with Python and R](https://coderefinery.github.io/programming4ds/), and [responsible use of generative AI in coding](https://coderefinery.github.io/coding-with-ai/)
+- **Lesson 4:** Git and GitHub, reproducibility, licenses and FAIR research software, with [CodeRefinery in a day](https://coderefinery.github.io/CR-in-a-day/)
+
+It is worth 3 ECTS. In 2026 we taught it online on two Fridays and Saturdays in April.
+"""
+links = [
+  { name = "Data Steward training", url = "https://www.tuni.fi/en/study-with-us/data-steward" },
+]
+
+[[roles.entries]]
+when = "2023 – now"
+title = "Instructor and co-organizer, research software workshops"
+place = "CSC – IT Center for Science"
+place_url = "https://csc.fi"
+text = "Licensing data and software, documenting research software, reproducible computational research, GitHub without the command line, and Software Management Plans."
+
+[[roles.entries]]
+when = "2021 – now"
+title = "Instructor and organizer, geocomputing courses"
+place = "CSC – IT Center for Science"
+place_url = "https://csc.fi"
+text = "Geocomputing in HPC environments, machine learning with spatial data, and geocomputing with Python and R."
+
+[[roles.entries]]
+when = "01/2021"
+title = "Instructor and co-organizer, Introduction to Conda for Data Scientists"
+place = "CodeRefinery and The Carpentries, with the universities of Oslo and Tromsø"
+
+[[roles.entries]]
+when = "09/2020"
+title = "Co-instructor, Python for Scientific Computing"
+place = "Aalto Scientific Computing, online"
+
+[[roles.entries]]
+when = "2019 – now"
+title = "Instructor and workshop co-organizer"
+place = "CodeRefinery"
+place_url = "https://coderefinery.org"
+text = "FAIR research software development, reproducibility, collaboration and technical trainer development."
+
+[[roles]]
+name = "Talks and outreach"
+
+[[roles.entries]]
+when = "09/2026"
+title = "Teaching Together at Scale: Lessons from the CodeRefinery Training Network"
+place = "Talk at the International Research Software Conference (IRSC26), Sheffield, UK"
+text = "What we have learned in CodeRefinery from teaching research software skills as a network of partner organizations. Part of the session on building sustainable software ecosystems and communities."
+links = [
+  { name = "Programme", url = "https://docs.google.com/document/d/1Y2veNrNu32I4vOJlWBoTYZqtlppnpaFmYdn2HvGrtw4/edit?tab=t.0" },
+  { name = "Conference", url = "https://www.researchsoft.org/irsc/program" },
+]
+
+[[roles.entries]]
+when = "09/2024"
+title = "Bring your own classroom to a CodeRefinery workshop"
+place = "Talk at RSECon24, Newcastle, UK"
+text = "How a streamed workshop can reach a few hundred participants and still feel like a small one: local partners host a classroom, where a team leader guides the discussions and exercises. With Radovan Bast."
+links = [
+  { name = "Abstract and slides", url = "https://doi.org/10.5281/zenodo.14290303" },
+  { name = "Blog post", url = "https://coderefinery.org/blog/bring-your-own-classroom/" },
+]
+
+[[roles.entries]]
+when = "09/2024"
+title = "Towards adoption of FAIR4RS: equipping researchers with FAIR research software skills"
+place = "Invited panelist at RSECon24, Newcastle, UK"
+text = "What training in FAIR research software should cover, how to reach and motivate researchers, and how to fund it."
+links = [
+  { name = "Abstract", url = "https://doi.org/10.5281/zenodo.14290363" },
+]
+
+[[roles.entries]]
+when = "07/2024"
+title = "HPC Challenges in Your Scientific Work"
+place = "Invited panelist at the International HPC Summer School, Kobe, Japan"
+text = "A panel for the students of the summer school, on the challenges of using high-performance computing in research."
+links = [
+  { name = "Programme", url = "https://ss24.ihpcss.org/agenda/" },
+]
+
+[[roles.entries]]
+when = "05/2024"
+title = "CodeRefinery: My pathway into Research Software Engineering"
+place = "Talk at the RSEHPC workshop, ISC 2024, Hamburg, Germany"
+text = "How I went from CodeRefinery workshop participant to helper, instructor and community manager, and an invitation to others to explore the communities that call to them."
+links = [
+  { name = "Programme", url = "https://www.rse-hpc.org/talks/Samantha_Wittke/" },
+  { name = "Slides", url = "https://doi.org/10.5281/zenodo.11204358" },
+]
+
+[[roles.entries]]
+when = "11/2022"
+title = "Speaker, Finnish Satellite Workshop and Remote Sensing Day"
+place = "Otaniemi, Finland"
+
+[[roles.entries]]
+when = "2021 – now"
+title = "Regular presenter, weekly research support sessions"
+place = "CSC – IT Center for Science"
+place_url = "https://csc.fi"
+text = "Short presentations for researchers in CSC's weekly online support sessions, on choosing the right CSC services, Git for researchers and similar topics."
+
+[[roles.entries]]
+when = "2021 – 2026"
+title = "Research infrastructure outreach"
+place = "CSC – IT Center for Science"
+place_url = "https://csc.fi"
+text = "Presenting CSC services to researchers and institutional decision-makers."
+
+[[roles.entries]]
+when = "11/2020"
+title = "Crop loss identification at field parcel scale using satellite remote sensing and machine learning"
+place = "Talk at FCAI AI Day 2020, online"
+text = "Can satellite images show which fields have lost their crop? We tested machine learning models on Landsat 7 images and records of about 1.4 million Finnish field parcels."
+links = [
+  { name = "Programme and abstract", url = "https://fcai.fi/ai-day-2020-scientific-presentations" },
+  { name = "Paper", url = "https://doi.org/10.1371/journal.pone.0251952" },
+]
+
+[[roles.entries]]
+when = "01/2020"
+title = "Exploring big Earth Observation data"
+place = "Talk at the Finnish Satellite Workshop and Remote Sensing Days, Otaniemi, Finland"
+links = [
+  { name = "Programme", url = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTQdjls11xysSUCUsBDXxqbgsDdiVV9JVzucA-66OiNVOS0Q9ZppjywbfpRDROMWhquIlkRkH6RX0VZ/pubhtml?gid=2112358070&single=true" },
+]
+
+[[talks]]
+year = "2026"
+title = "Services, training and communities for data stewards"
+url = "https://siili.rahtiapp.fi/CSC_service_overview_datasteward26?view"
+tags = ["Teaching materials", "CodeRefinery", "CSC", "HPC"]
+
+[[talks]]
+year = "2026"
+title = "CodeRefinery in a day"
+url = "https://coderefinery.github.io/CR-in-a-day/"
+tags = ["Teaching materials", "CodeRefinery", "Research software"]
+
+[[talks]]
+year = "2026"
+title = "Responsible use of generative AI in assisted coding"
+url = "https://coderefinery.github.io/coding-with-ai/"
+tags = ["Teaching materials", "CodeRefinery", "Research software"]
+
+[[talks]]
+year = "2026"
+title = "Reproducible research - Preparing code to be usable by you and others in the future"
+url = "https://doi.org/10.5281/zenodo.21794846"
+tags = ["Teaching materials", "CodeRefinery", "Reproducibility"]
+
+[[talks]]
+year = "2026"
+title = "How to document your research software"
+url = "https://doi.org/10.5281/zenodo.21777441"
+tags = ["Teaching materials", "CodeRefinery"]
+
+[[talks]]
+year = "2026"
+title = "Greetings from the North - News from Nordic-RSE"
+url = "https://doi.org/10.5281/zenodo.22673326"
+tags = ["Talks", "Nordic-RSE", "Research software"]
+
+[[talks]]
+year = "2026"
+title = "From Quick Script to Reproducible Workflow: Small Research Software Engineering Habits, Big Impact"
+url = "https://doi.org/10.5281/zenodo.18672668"
+tags = ["Talks", "Reproducibility", "Research software"]
+
+[[talks]]
+year = "2025"
+title = "Which CSC service for research suits my needs?"
+url = "https://siili.rahtiapp.fi/weekly_CSC_service_overview_25"
+tags = ["Talks", "CSC", "HPC"]
+
+[[talks]]
+year = "2025"
+title = "Introduction to deep learning"
+url = "https://doi.org/10.5281/zenodo.17276401"
+tags = ["Teaching materials"]
+
+[[talks]]
+year = "2025"
+title = "Licensing Data and Code – Key Steps Towards Reusability Workshop"
+url = "https://doi.org/10.5281/zenodo.14649781"
+tags = ["Teaching materials"]
+
+[[talks]]
+year = "2025"
+title = "Research Software Engineering for you"
+url = "https://doi.org/10.5281/zenodo.16894294"
+tags = ["Talks", "Research software"]
+
+[[talks]]
+year = "2025"
+title = "CodeRefinery training materials"
+url = "https://github.com/coderefinery/presentations/blob/main/2025-RSECon.md"
+tags = ["Talks", "CodeRefinery"]
+
+[[talks]]
+year = "2025"
+title = "CodeRefinery: Where Research Software Engineers can begin and grow"
+url = "https://doi.org/10.5281/zenodo.15470651"
+tags = ["Talks", "CodeRefinery", "Research software"]
+
+[[talks]]
+year = "2024"
+title = "CodeRefinery - collaboratively training the next generation of Research Software Engineers"
+url = "https://doi.org/10.5281/zenodo.11065411"
+tags = ["Talks", "CodeRefinery", "Research software"]
+
+[[talks]]
+year = "2023"
+title = "Git for researchers"
+url = "https://doi.org/10.5281/zenodo.8279949"
+tags = ["Talks", "CSC", "Research software"]
+
+[[talks]]
+year = "2023"
+title = "Experiences from teaching basic RSE skills with CodeRefinery"
+url = "https://doi.org/10.5281/zenodo.8317155"
+tags = ["Talks", "CodeRefinery", "Research software"]

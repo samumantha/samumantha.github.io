@@ -1,18 +1,44 @@
-# On every push this script is executed
-on: push
+# Builds the site with Zola and publishes it on every push to main
 name: Build and deploy GH Pages
+on:
+  push:
+    branches: [main]
+
+# Lets the built-in GitHub token push to the gh-pages branch
+permissions:
+  contents: write
+
+env:
+  # To update Zola, change both. The checksum is listed next to
+  # zola-v*-x86_64-unknown-linux-gnu.tar.gz on https://github.com/getzola/zola/releases
+  ZOLA_VERSION: 0.23.6
+  ZOLA_SHA256: 8f5132b3522412d04e395e0b25f6d68613ad272a873e54a2b3ebf664873024a4
+
 jobs:
   build:
-    name: shalzz/zola-deploy-action
     runs-on: ubuntu-latest
     steps:
-    # Checkout
-    - uses: actions/checkout@main
-    # Build & deploy
-    - name: shalzz/zola-deploy-action
-      uses: shalzz/zola-deploy-action@v0.13.0
+    - uses: actions/checkout@v4
+
+    - name: Install Zola
+      run: |
+        cd "$RUNNER_TEMP"
+        curl -sSfL -o zola.tar.gz "https://github.com/getzola/zola/releases/download/v${ZOLA_VERSION}/zola-v${ZOLA_VERSION}-x86_64-unknown-linux-gnu.tar.gz"
+        echo "${ZOLA_SHA256}  zola.tar.gz" | sha256sum --check
+        tar xzf zola.tar.gz zola
+
+    - name: Build
+      run: '"$RUNNER_TEMP/zola" build --output-dir "$RUNNER_TEMP/site"'
+
+    - name: Publish to gh-pages
       env:
-        # Target branch
-        PAGES_BRANCH: gh-pages
-        # Provide personal access token
-        TOKEN: ${{ secrets.TOKEN }}
+        GITHUB_TOKEN: ${{ github.token }}
+      run: |
+        cd "$RUNNER_TEMP/site"
+        touch .nojekyll
+        git init -q -b gh-pages
+        git config user.name "github-actions[bot]"
+        git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+        git add .
+        git commit -q -m "Deploy ${GITHUB_SHA}"
+        git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" gh-pages

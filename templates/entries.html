@@ -1,0 +1,28 @@
+{# Expects `entries`: dated items with a title and optional place, text, image and links.
+   `image` is a path inside content/, with `alt` and an optional `credit`. #}
+<div class="entries">
+  {% for e in entries %}
+  <article class="entry">
+    <p class="accent-data">{{ e.when or "" }}</p>
+    <div>
+      <h3>{% if e.title_url %}<a href="{{ e.title_url }}">{{ e.title }}</a>{% else %}{{ e.title }}{% endif %}</h3>
+      {% if e.place %}<p class="place">{% if e.place_url %}<a href="{{ e.place_url }}">{{ e.place }}</a>{% else %}{{ e.place }}{% endif %}</p>{% endif %}
+      {% if e.text %}{{ e.text | markdown | safe }}{% endif %}
+      {% if e.image %}
+      {% set small = resize_image(path="content/" ~ e.image, width=640, height=640, op="fit") %}
+      <img class="entry-image" src="{{ small.url }}" width="{{ small.width }}" height="{{ small.height }}" alt="{{ e.alt or "" }}">
+      {% if e.credit %}<p class="entry-credit">{{ e.credit | markdown(inline=true) | safe }}</p>{% endif %}
+      {% endif %}
+      {% if e.links %}<p class="entry-links">{% for l in e.links %}<a href="{{ l.url }}">{{ l.name }}</a>{% endfor %}</p>{% endif %}
+      {% if e.roles %}{% for r in e.roles %}
+      <div class="role">
+        <h4>{{ r.title }}</h4>
+        {% if r.when %}<p class="accent-data">{{ r.when }}</p>{% endif %}
+        {% if r.text %}{{ r.text | markdown | safe }}{% endif %}
+        {% if r.links %}<p class="entry-links">{% for l in r.links %}<a href="{{ l.url }}">{{ l.name }}</a>{% endfor %}</p>{% endif %}
+      </div>
+      {% endfor %}{% endif %}
+    </div>
+  </article>
+  {% endfor %}
+</div>
