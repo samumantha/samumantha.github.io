@@ -1,0 +1,72 @@
+# The timeline on the About page.
+# In an entry only `title` is required; `when`, `place`, `place_url`, `text` and `links` are optional.
+# Several roles at one employer go in [[sections.entries.roles]], newest first,
+# each with `title`, `when`, `text` and `links`.
+
+[[sections]]
+name = "Work"
+
+[[sections.entries]]
+when = "09/2021 – now"
+title = "CSC – IT Center for Science, Finland"
+title_url = "https://csc.fi"
+
+[[sections.entries.roles]]
+title = "Research Software Engineer"
+when = "2024 – now"
+text = """
+- **CodeRefinery:** community manager since 2024 and project manager since 2025. Working with 11 Nordic partner organizations and about 30 collaborators on planning, budget, reporting, and keeping the project and its community going in the long run.
+- **FAIR training materials:** making the CodeRefinery lessons more FAIR (findable, accessible, interoperable and reusable), building on work started by a colleague and together with others in CodeRefinery. The lessons now carry [machine-readable metadata](https://coderefinery.org/blog/fair-lesson/), so that search engines and catalogues can find them, and releases get a citable DOI. Also writing the [manual pages](https://coderefinery.github.io/manuals/lesson-fair/) that explain the process, so that others can reuse it.
+- **Scientific Computing Ambassador Programme:** co-leading the programme and developing its activities, so that CSC and Finnish research organizations can learn from each other.
+- **ELIXIR Finland:** Deputy Training Coordinator, helping to develop and coordinate training in Finland and with the other ELIXIR countries.
+- **Training:** helping to develop CSC's customer training, organizing courses together with partners, writing materials and guides, and supporting colleagues who teach.
+- **Outreach:** talking with researchers, educators and research support staff about CSC's services, research software engineering and scientific computing.
+- **Funding and strategy:** looking for funding opportunities, contributing to proposals, and building partnerships that help projects last.
+- **Mentoring and teamwork:** leading and facilitating teams across organizations, and mentoring contributors and new instructors.
+"""
+links = [
+  { name = "CodeRefinery", url = "https://coderefinery.org" },
+  { name = "CodeRefinery at NeIC", url = "https://neic.no/coderefinery/" },
+]
+
+[[sections.entries.roles]]
+title = "Geoinformatics Specialist"
+when = "09/2021 – 2024"
+text = """
+- **User support:** helping researchers get started with supercomputers, especially those working with geospatial data.
+- **Training:** organizing and teaching courses on geocomputing with Python and R, machine learning with spatial data, and using supercomputers for both.
+- **Documentation:** writing guides and tutorials that researchers can follow on their own.
+"""
+
+[[sections.entries]]
+when = "10/2016 – 12/2026"
+title = "Researcher"
+place = "Finnish Geospatial Research Institute (FGI), Finland"
+text = """
+Master's thesis, followed by research for the dissertation, mostly part time.
+
+- **Research:** using time series of satellite images and laser scans to study fields and forests, and publishing the results together with colleagues.
+- **FAIR software and data:** developing the EODIE software and supporting the FAIRification of the LiPheStream dataset. Both are under [Research outputs](/research-outputs/#software-and-data).
+"""
+
+[[sections]]
+name = "Education"
+
+[[sections.entries]]
+when = "2026"
+title = "Doctor of Science, Geoinformatics / Remote Sensing"
+place = "Aalto University and Finnish Geospatial Research Institute, Finland"
+text = "Dissertation: *Applications of open remote sensing tools and multitemporal data in natural resource monitoring*."
+links = [
+  { name = "Dissertation", url = "https://aaltodoc.aalto.fi/handle/123456789/146709" },
+]
+
+[[sections.entries]]
+when = "2017"
+title = "Master of Science, Geomatics / Geo-information Technology"
+place = "HafenCity University Hamburg, Germany"
+
+[[sections.entries]]
+when = "2014"
+title = "Bachelor of Science, Environmental Sciences / Geoecology"
+place = "University of Bayreuth, Germany"
