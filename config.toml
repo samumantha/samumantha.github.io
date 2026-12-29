@@ -18,6 +18,7 @@ smart_punctuation = true
 
 [extra]
 author = "Samantha Wittke"
+# Penguin by GrafxKid, edited by Zombie Rat, CC0: https://opengameart.org/content/super-random-penguin-edit
 favicon = "favicon.ico"
 
 # The top menu, in order. Use `path` for own pages and `url` for other sites.
