@@ -11,7 +11,7 @@ compile_sass = false
 build_search_index = false
 
 # Used to build the pages, but not published as files
-ignored_content = ["**/about.toml", "**/publications.toml", "**/talks.toml"]
+ignored_content = ["**/about.toml", "**/communities.toml", "**/publications.toml", "**/talks.toml"]
 
 [markdown]
 smart_punctuation = true
@@ -28,5 +28,4 @@ header_nav = [
   { path = "@/publications/index.md", name = "Research outputs" },
   # Hidden for now. To bring the blog back, uncomment it here and remove `draft = true` from its files.
   # { path = "@/blog/_index.md", name = "Blog" },
-  { url = "https://github.com/samumantha", name = "GitHub" },
 ]

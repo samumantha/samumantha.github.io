@@ -1,0 +1,16 @@
+{# Expects `communities`, the list from content/communities/communities.toml #}
+<div class="cards">
+  {% for p in communities %}
+  <article class="card">
+    {% if p.image %}
+    {% set small = resize_image(path="content/communities/" ~ p.image, width=800, height=800, op="fit") %}
+    <img{% if p.photo %} class="card-photo"{% endif %} src="{{ small.url }}" width="{{ small.width }}" height="{{ small.height }}" alt="{{ p.alt or "" }}">
+    {% else %}
+    <div class="card-placeholder">[Picture to come]</div>
+    {% endif %}
+    {% if p.credit %}<p class="card-credit">{{ p.credit | markdown(inline=true) | safe }}</p>{% endif %}
+    <h3>{% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</h3>
+    {{ p.text | markdown | safe }}
+  </article>
+  {% endfor %}
+</div>

@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block extra_head %}<link rel="stylesheet" href="{{ get_url(path="css/site.css", cachebust=true) }}">{% endblock extra_head %}
+
+{% block content %}
+{% set data = load_data(path="content/communities/communities.toml") %}
+{% set communities = data.communities %}
+<div class="intro">
+  {% if section.extra.photo %}
+  {% set photo = resize_image(path="content/" ~ section.extra.photo, width=500, height=500, op="fill") %}
+  <img class="portrait" src="{{ photo.url }}" width="250" height="250" alt="{{ section.extra.photo_alt or "" }}">
+  {% endif %}
+  <div>{{ section.content | safe }}</div>
+</div>
+<h2>Communities I work with</h2>
+{% include "community-cards.html" %}
+{% if section.extra.beyond_work %}
+<h2>Beyond work</h2>
+{{ section.extra.beyond_work | markdown | safe }}
+{% endif %}
+{% endblock content %}
