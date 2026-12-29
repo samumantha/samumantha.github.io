@@ -70,3 +70,81 @@ place = "HafenCity University Hamburg, Germany"
 when = "2014"
 title = "Bachelor of Science, Environmental Sciences / Geoecology"
 place = "University of Bayreuth, Germany"
+
+[[sections]]
+name = "Certifications and training"
+
+[[sections.entries]]
+when = "2026"
+title = "Certified Community Manager"
+place = "Center for Scientific Collaboration and Community Engagement - CSCCE"
+text = "Gave me a vocabulary and frameworks for things I was already doing in my communities, and new tools for online engagement, working with volunteers and empowering community champions. Just as valuable: getting to know other community managers in similar situations."
+links = [
+  { name = "Programme", url = "https://www.cscce.org/trainings/cscce-community-manager-certification-program/" },
+  { name = "Blog", url = "https://www.cscce.org/2026/11/19/congratulations-to-our-newest-cscce-certified-community-managers-q4-2026/" },
+]
+
+[[sections.entries]]
+when = "2026"
+title = "Train-the-Trainer mentorship"
+place = "ELIXIR and GOBLET"
+text = "Prepared me to train other trainers, and to organize and teach Train-the-Trainer courses in Finland, such as the one at CSC in November 2026."
+links = [
+  { name = "Programme", url = "https://elixir-europe-training.github.io/ELIXIR-Training-SPLASH/train-the-trainer-mentorship" },
+]
+
+[[sections.entries]]
+when = "03/2026 – 04/2026"
+title = "OSPARK Bootcamp"
+place = "Digital Research Academy and OLS"
+text = "Open Science Promotion and Advocacy for Research Knowledge: outreach and marketing for open research initiatives and communities."
+links = [
+  { name = "Project", url = "https://oscars-project.eu/projects/ospark-bootcamp-open-science-promotion-and-advocacy-research-knowledge-bootcamp" },
+]
+
+[[sections.entries]]
+when = "10/2025 – 11/2025"
+title = "CyberAmbassadors"
+place = "Michigan State University, funded by the US National Science Foundation"
+text = "Certificate in professional skills: communication, teamwork and leadership."
+links = [
+  { name = "Programme", url = "https://sites.google.com/msu.edu/cyberambassadors/" },
+]
+
+[[sections.entries]]
+when = "10/2022"
+title = "Basics of facilitation"
+place = "Grape People, Finland"
+place_url = "https://grapepeople.fi/"
+text = "Taught me how to make meetings warm and welcoming, and how to help everyone feel seen, heard and involved in discussions and decisions."
+
+[[sections.entries]]
+when = "2020"
+title = "Certified Instructor"
+place = "The Carpentries and CodeRefinery"
+text = "Taught me how people learn, which teaching practices are backed by evidence, and how to make a classroom welcoming for everyone, with plenty of live practice and feedback. It also qualifies me to teach and organize Carpentries workshops."
+links = [
+  { name = "Instructor training", url = "https://carpentries.org/instructor-training/" },
+]
+
+[[sections]]
+name = "Languages"
+
+[[sections.entries]]
+when = "Native"
+title = "German"
+
+[[sections.entries]]
+when = "C1"
+title = "English"
+place = "Self-assessed"
+
+[[sections.entries]]
+when = "C1"
+title = "Norwegian"
+place = "Bergen test, 2009"
+
+[[sections.entries]]
+when = "B1"
+title = "Finnish"
+place = "Self-assessed"
