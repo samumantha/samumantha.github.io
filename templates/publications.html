@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block extra_head %}<link rel="stylesheet" href="{{ get_url(path="css/site.css", cachebust=true) }}">{% endblock extra_head %}
+
+{% block content %}
+{% set data = load_data(path="content/publications/publications.toml") %}
+<h1>{{ page.title }}</h1>
+{{ page.content | safe }}
+<h2>Papers</h2>
+<ul class="talks">
+  {% for p in data.publications %}
+  <li class="talk">
+    <span class="accent-data">{{ p.year }}</span>
+    <div>
+      <a href="{{ p.url }}">{{ p.title }}</a>
+      <span class="talk-tags">{{ p.authors | markdown(inline=true) | safe }}. <em>{{ p.journal }}</em></span>
+    </div>
+  </li>
+  {% endfor %}
+</ul>
+<section id="software-and-data">
+  <h2>Software and data</h2>
+  {% set entries = data.outputs %}
+  {% include "entries.html" %}
+</section>
+<h2>Blog posts</h2>
+<p>I write regularly for the <a href="https://coderefinery.org/blog/">CodeRefinery</a> and <a href="https://nordic-rse.org/blog/">Nordic-RSE</a> blogs, about teaching, community building and research software. A selection:</p>
+<ul class="talks">
+  {% for p in data.posts %}
+  <li class="talk">
+    <span class="accent-data">{{ p.year }}</span>
+    <div>
+      <a href="{{ p.url }}">{{ p.title }}</a>
+      <span class="talk-tags">{{ p.authors | markdown(inline=true) | safe }}. <em>{{ p.blog }} blog</em></span>
+    </div>
+  </li>
+  {% endfor %}
+</ul>
+{% endblock content %}

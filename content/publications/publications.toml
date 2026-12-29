@@ -1,0 +1,209 @@
+# Everything on the Research outputs page comes from this file, in this order:
+# papers under `publications`, software and datasets under `outputs`, blog posts under `posts`.
+
+[[publications]]
+year = "2025"
+title = "Strengthening bioinformatics education: e-learning initiatives across ELIXIR Nodes and Communities"
+authors = "Monique Zahn-Zabala, Minna Ahokas, …, **Samantha Wittke** and others"
+journal = "F1000Research"
+url = "https://doi.org/10.12688/f1000research.173116.1"
+
+[[publications]]
+year = "2025"
+title = "Tillage and biomass detection for estimating winter-time cropland management practices with satellite remote sensing"
+authors = "Maria Yli-Heikkilä, Arto Klami, **Samantha Wittke** and others"
+journal = "European Journal of Remote Sensing"
+url = "https://doi.org/10.1080/22797254.2025.2525967"
+
+[[publications]]
+year = "2025"
+title = "Exercise: Design a Learning Pathway"
+authors = "Weronika Filinger, Jeremy Cohen, **Samantha Wittke**"
+journal = "The Journal of Computational Science Education"
+url = "https://doi.org/10.22369/issn.2153-4136/16/1/3"
+
+[[publications]]
+year = "2025"
+title = "Examining low-intensity surface fires in boreal forests using sentinel-2 time series and bitemporal terrestrial laser scanning"
+authors = "N. Tienaho, **Samantha Wittke**, T. Yrttimaa, A. Kivimäki, E. Puttonen, N. Saarinen, M. Vastaranta"
+journal = "Scandinavian Journal of Forest Research"
+url = "https://doi.org/10.1080/02827581.2025.2457469"
+
+[[publications]]
+year = "2024"
+title = "Foundational Competencies and Responsibilities of a Research Software Engineer"
+authors = "Florian Goth, Renato Alves, …, **Samantha Wittke**"
+journal = "F1000Research"
+url = "https://doi.org/10.12688/f1000research.157778.1"
+
+[[publications]]
+year = "2024"
+title = "LiPheStream - A 18-month high spatiotemporal resolution point cloud time series of Boreal trees from Finland"
+authors = "**Samantha Wittke**, Mariana Campos, Lassi Ruoppa and others"
+journal = "Scientific Data"
+url = "https://doi.org/10.1038/s41597-024-04143-w"
+
+[[publications]]
+year = "2024"
+title = "Building HPC Learning Pathways: Understanding our Community"
+authors = "Weronika Filinger, Julie Mullen, Jeremy Cohen, **Samantha Wittke**, Ann Backhaus"
+journal = "Practice and Experience in Advanced Research Computing 2024: Human Powered Computing"
+url = "https://doi.org/10.1145/3626203.3670513"
+
+[[publications]]
+year = "2023"
+title = "EODIE — Earth Observation Data Information Extractor"
+authors = "**Samantha Wittke**, Anne Fouilloux, Petteri Lehti and others"
+journal = "SoftwareX"
+url = "https://doi.org/10.1016/j.softx.2023.101421"
+
+[[publications]]
+year = "2022"
+title = "Scalable Crop Yield Prediction with Sentinel-2 Time Series and Temporal Convolutional Network"
+authors = "Maria Yli-Heikkilä, **Samantha Wittke**, Markku Luotamo, Eetu Puttonen, Mi Sulkava, Petri Pellikka, Janne Heiskanen, Arto Klami"
+journal = "Remote Sensing"
+url = "https://doi.org/10.3390/rs14174193"
+
+[[publications]]
+year = "2021"
+title = "Crop loss identification at field parcel scale using satellite remote sensing and machine learning"
+authors = "Santosh Hiremath, **Samantha Wittke**, Taru Palosuo and others"
+journal = "PLOS ONE"
+url = "https://doi.org/10.1371/journal.pone.0251952"
+
+[[publications]]
+year = "2019"
+title = "Land use optimization tool for sustainable intensification of high-latitude agricultural systems"
+authors = "Pirjo Peltonen-Sainio, Lauri Jauhiainen, Heikki Laurila, Jaana Sorvali, Eija Honkavaara, **Samantha Wittke**, Mika Karjalainen, Eetu Puttonen"
+journal = "Land Use Policy"
+url = "https://doi.org/10.1016/j.landusepol.2019.104104"
+
+[[publications]]
+year = "2019"
+title = "A Clustering Framework for Monitoring Circadian Rhythm in Structural Dynamics in Plants From Terrestrial Laser Scanning Time Series"
+authors = "Eetu Puttonen, Matti Lehtomäki, …, **Samantha Wittke** and others"
+journal = "Frontiers in Plant Science"
+url = "https://doi.org/10.3389/fpls.2019.00486"
+
+[[publications]]
+year = "2019"
+title = "Pre-crop Values From Satellite Images for Various Previous and Subsequent Crop Combinations"
+authors = "Pirjo Peltonen-Sainio, Lauri Jauhiainen, Eija Honkavaara, **Samantha Wittke**, Mika Karjalainen, Eetu Puttonen"
+journal = "Frontiers in Plant Science"
+url = "https://doi.org/10.3389/fpls.2019.00462"
+
+[[publications]]
+year = "2019"
+title = "Comparison of two-dimensional multitemporal Sentinel-2 data with three-dimensional remote sensing data sources for forest inventory parameter estimation over a boreal forest"
+authors = "**Samantha Wittke**, Xiaowei Yu, Mika Karjalainen, Juha Hyyppä, Eetu Puttonen"
+journal = "International Journal of Applied Earth Observation and Geoinformation"
+url = "https://doi.org/10.1016/j.jag.2018.11.009"
+
+[[outputs]]
+when = "2024"
+title = "LiPheStream"
+place = "Dataset, Finnish Geospatial Research Institute (FGI)"
+text = "An 18-month laser scanning time series of boreal trees in Finland. I supported its FAIRification: the dataset is openly available with a DOI, a CC BY 4.0 licence and the scripts used to process it, and is described in a data paper."
+image = "publications/liphestream.jpg"
+alt = "Laser scans of two tree crowns seen from the side, coloured by how strongly they reflect the laser"
+credit = "Figure 4 from [Wittke et al. (2024)](https://doi.org/10.1038/s41597-024-04143-w), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), cropped"
+links = [
+  { name = "Dataset", url = "https://doi.org/10.23729/cf81f7f3-faaa-4729-aa1c-aa4dd38951aa" },
+  { name = "Data paper", url = "https://doi.org/10.1038/s41597-024-04143-w" },
+]
+
+[[outputs]]
+when = "2023"
+title = "EODIE"
+place = "Software, Finnish Geospatial Research Institute (FGI)"
+text = "Open-source Python software for extracting information from Earth observation data, published with a peer-reviewed paper so that others can find, cite and reuse it."
+image = "publications/eodie.png"
+alt = "Example plot: mean NDVI from May to September 2019, with dates marked where less than 70% of pixels were available"
+links = [
+  { name = "Code", url = "https://gitlab.com/fgi_nls/public/EODIE" },
+  { name = "Paper", url = "https://doi.org/10.1016/j.softx.2023.101421" },
+]
+
+[[posts]]
+year = "2026"
+title = "Making CodeRefinery lessons machine-readable"
+authors = "**Samantha Wittke**"
+blog = "CodeRefinery"
+url = "https://coderefinery.org/blog/fair-lesson/"
+
+[[posts]]
+year = "2026"
+title = "Celebrating International RSE Day in Finland"
+authors = "**Samantha Wittke**"
+blog = "Nordic-RSE"
+url = "https://nordic-rse.org/blog/international-rse-day/"
+
+[[posts]]
+year = "2026"
+title = "Nordic RSEs: satisfied, skilled and in demand but looking for clearer career paths"
+authors = "Florence Bockting, **Samantha Wittke**"
+blog = "Nordic-RSE"
+url = "https://nordic-rse.org/blog/rse-survey-analysis/"
+
+[[posts]]
+year = "2026"
+title = "Results from our 2026 post workshop survey"
+authors = "**Samantha Wittke**"
+blog = "CodeRefinery"
+url = "https://coderefinery.org/blog/post-workshop-survey/"
+
+[[posts]]
+year = "2026"
+title = "The Finnish RSE meetup 2026"
+authors = "**Samantha Wittke**"
+blog = "Nordic-RSE"
+url = "https://nordic-rse.org/blog/rse-fi/"
+
+[[posts]]
+year = "2025"
+title = "Nordic-RSE friendship book"
+authors = "**Samantha Wittke**"
+blog = "Nordic-RSE"
+url = "https://nordic-rse.org/blog/friendshipbook/"
+
+[[posts]]
+year = "2025"
+title = "RSE worldwide session at RSECon25 - taking inspiration back to the Nordics"
+authors = "**Samantha Wittke**"
+blog = "Nordic-RSE"
+url = "https://nordic-rse.org/blog/rsecon-worldwide/"
+
+[[posts]]
+year = "2025"
+title = "RSE Meetup in the Helsinki Region – Celebrating International RSE Day!"
+authors = "**Samantha Wittke**"
+blog = "Nordic-RSE"
+url = "https://nordic-rse.org/blog/int-rse-day/"
+
+[[posts]]
+year = "2024"
+title = "Bring your own classroom to a CodeRefinery workshop"
+authors = "**Samantha Wittke**"
+blog = "CodeRefinery"
+url = "https://coderefinery.org/blog/bring-your-own-classroom/"
+
+[[posts]]
+year = "2024"
+title = "Small steps towards sustainable and open research - or why you should care about Research Software Engineering"
+authors = "Aurélie Vancraeyenest, **Samantha Wittke**, Konstantin Stadler"
+blog = "Nordic-RSE"
+url = "https://nordic-rse.org/blog/why-rse/"
+
+[[posts]]
+year = "2024"
+title = "Insights from the first Nordic-RSE conference in May 2024"
+authors = "**Samantha Wittke**"
+blog = "Nordic-RSE"
+url = "https://nordic-rse.org/blog/nrse-conference/"
+
+[[posts]]
+year = "2023"
+title = "Summary of the first Finnish RSE meetup"
+authors = "**Samantha Wittke**, Richard Darst"
+blog = "Nordic-RSE"
+url = "https://nordic-rse.org/blog/first-finnish-rse-meetup/"
