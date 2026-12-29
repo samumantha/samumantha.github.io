@@ -5,6 +5,7 @@
 {% block content %}
 {% set data = load_data(path="content/communities/communities.toml") %}
 {% set communities = data.communities %}
+{% if section.extra.notice %}<p class="notice">{{ section.extra.notice }}</p>{% endif %}
 <div class="intro">
   {% if section.extra.photo %}
   {% set photo = resize_image(path="content/" ~ section.extra.photo, width=500, height=500, op="fill") %}

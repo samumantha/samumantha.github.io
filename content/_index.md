@@ -1,5 +1,8 @@
 +++
 [extra]
+# Banner at the top of the homepage. Remove it to hide the banner.
+notice = "🚧 This website is new and still a work in progress. Spotted something odd? Let me know!"
+
 photo = "samantha-wittke.jpg"
 photo_alt = "Portrait of Samantha Wittke"
 
