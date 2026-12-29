@@ -10,9 +10,6 @@ theme = "anemone"
 compile_sass = false
 build_search_index = false
 
-# Used to build the CV page, but not published as a file
-ignored_content = ["**/cv.toml"]
-
 [markdown]
 smart_punctuation = true
 
@@ -23,9 +20,7 @@ favicon = "favicon.ico"
 # The top menu, in order. Use `path` for own pages and `url` for other sites.
 header_nav = [
   { path = "@/_index.md", name = "Home" },
-  { path = "@/cv/index.md", name = "CV" },
-  # Hidden for now. To bring a page back, uncomment it here and remove `draft = true` from its file(s).
+  # Hidden for now. To bring the blog back, uncomment it here and remove `draft = true` from its files.
   # { path = "@/blog/_index.md", name = "Blog" },
-  # { path = "@/about.md", name = "About" },
   { url = "https://github.com/samumantha", name = "GitHub" },
 ]
