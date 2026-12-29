@@ -1,10 +1,6 @@
 +++
 title = "About"
 template = "about.html"
-
-[extra]
-# To offer a CV for download, put the PDF in this folder and uncomment this line:
-# cv_pdf = "samantha-wittke-cv.pdf"
 +++
 
 I came to research software through environmental science. I studied in Bayreuth and Hamburg, and moved to Finland as an exchange student. Studying at Aalto University led to a job at the Finnish Geospatial Research Institute, where I wrote my master's thesis and stayed on to work with multispectral spaceborne and LiDAR data. There I discovered the command line and Bash scripts, and loved them: I could repeat my computations without clicking through every step again. I also learned to use supercomputers, and found myself writing more and more code.
