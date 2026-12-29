@@ -1,0 +1,46 @@
+/* Homepage, Talks and Research outputs pages, on top of the anemone theme */
+.notice { margin-block: 1rem; padding: 0.5rem 1rem; border: 2px dashed var(--accent); border-radius: 15px; }
+
+.intro { display: grid; grid-template-columns: minmax(0, 1fr) 12rem; gap: 2rem; align-items: start; }
+.intro > div { grid-column: 1; grid-row: 1; }
+.portrait { grid-column: 2; grid-row: 1; width: 100%; max-width: 100%; margin-block-start: 1rem; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); gap: 1.5rem; margin-block: 1rem; }
+.card img, .card-placeholder { width: 100%; max-width: 100%; height: 10rem; }
+.card img { object-fit: contain; background: #ffffff; padding: 0.75rem; }
+.card img.card-photo { object-fit: cover; padding: 0.125rem; }
+.card .card-credit { margin-block: 0.25rem 0; color: var(--text-light); font-size: 0.75rem; }
+.card-placeholder { display: grid; place-items: center; border: 2px dashed var(--border); border-radius: 15px; color: var(--text-light); }
+.card h3 { font-size: 1.125rem; margin-block: 0.75rem 0; }
+.card h3::before { content: none; }
+.card p { margin-block: 0.5rem; }
+
+.tags { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; margin-block: 1.5rem; padding: 0.5rem 1rem; }
+.tags label { display: inline-block; margin: 0; cursor: pointer; }
+.talks { list-style: none; padding: 0; }
+.talk { display: grid; grid-template-columns: 3rem minmax(0, 1fr); gap: 1rem; margin-block-end: 1rem; }
+.talk-tags { display: block; color: var(--text-light); font-size: 0.875rem; }
+
+@media (max-width: 720px) {
+  .intro { grid-template-columns: 1fr; gap: 0; }
+  .intro > div, .portrait { grid-column: 1; grid-row: auto; }
+  .portrait { max-width: 10rem; }
+}
+
+/* Dated entries on the About, Talks and Research outputs pages */
+.entry { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 0 1rem; margin-block: 1.25rem; }
+.entry p { margin-block: 0.25rem; }
+.entry > p { margin-block: 0; }
+.entry h3 { margin: 0; font-size: 1rem; line-height: 1.5; }
+.entry h3::before { content: none; }
+.place { color: var(--text-light); }
+.role { margin-block: 0.75rem 1.25rem; padding-inline-start: 1rem; border-inline-start: 2px solid var(--accent); }
+.role h4 { margin: 0; font-size: 1rem; line-height: 1.5; }
+.role h4::before { content: none; }
+.entry-image { display: block; width: auto; max-width: min(100%, 20rem); height: auto; margin-block: 0.75rem 0.25rem; padding: 0.5rem; background: #ffffff; }
+.entry .entry-credit { color: var(--text-light); font-size: 0.75rem; }
+.entry-links { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
+
+@media (max-width: 720px) {
+  .entry { grid-template-columns: 1fr; }
+}
